@@ -1,7 +1,8 @@
 import axios from 'axios'
 import type { TripFormData, TripPlanResponse } from '@/types'
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
+// VITE_API_BASE_URL 允许显式传空字符串（走同源反代），因此不能用 ||
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:8000'
 // 多 Agent + MCP + 长 JSON 规划常超过 5 分钟；默认 12 分钟，可用 VITE_API_TIMEOUT_MS 覆盖
 const API_TIMEOUT_MS = Number(import.meta.env.VITE_API_TIMEOUT_MS || 720000)
 
