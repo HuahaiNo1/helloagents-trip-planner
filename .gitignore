@@ -37,3 +37,6 @@ htmlcov/
 # 日志
 *.log
 docs-md-bundle.zip
+
+# 本地文档目录（不纳入版本库）
+docs/
