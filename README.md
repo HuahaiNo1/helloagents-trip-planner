@@ -59,7 +59,7 @@ helloagents-trip-planner/
 └── README.md
 ```
 
-更多说明见 [docs 目录](docs/README.md)（含 [部署上线](docs/部署上线.md)、[可优化建议](docs/可优化建议.md) 等）。
+说明类 Markdown 放在本地 `docs/` 目录（已加入 `.gitignore`，不随仓库推送）。可自行维护 `docs/README.md`、`docs/部署上线.md`、`docs/可优化建议.md` 等。
 
 ### Docker Compose（可选）
 
